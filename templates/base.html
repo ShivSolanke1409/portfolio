@@ -1,0 +1,83 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        {% block title %}
+        SHIV.DEV
+        {% endblock %}
+    </title>
+
+    <!-- Tailwind -->
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Tailwind Configuration -->
+
+    <script src="{% static 'js/tailwind-config.js' %}"></script>
+
+    <!-- Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="{% static 'css/style.css' %}">
+
+    <link rel="stylesheet"
+          href="{% static 'css/animations.css' %}">
+
+</head>
+
+<body class="bg-background text-on-background font-body-md">
+
+    <!-- Scroll Progress -->
+
+    <div id="progress"
+         class="scroll-progress"></div>
+
+    <!-- Navbar -->
+
+    {% include "includes/navbar.html" %}
+
+    <!-- Main -->
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+    <!-- Footer -->
+
+    {% include "includes/footer.html" %}
+
+    <!-- JavaScript -->
+
+    <script src="{% static 'js/main.js' %}"></script>
+
+    <script src="{% static 'js/shader.js' %}"></script>
+
+    <script src="{% static 'js/three-scene.js' %}"></script>
+
+</body>
+
+</html>

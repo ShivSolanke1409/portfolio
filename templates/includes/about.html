@@ -1,0 +1,32 @@
+{% load static %}
+<section id="about" class="py-24 px-6 lg:px-8">
+    <div class="max-w-container-max mx-auto">
+        <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-12 items-start">
+            <div class="reveal">
+                <p class="text-primary-fixed-dim uppercase tracking-[0.3em] text-sm font-semibold">About Me</p>
+                <h2 class="mt-4 text-3xl lg:text-4xl font-bold text-white">Backend-first engineer with a product mindset.</h2>
+                <p class="mt-6 text-lg leading-8 text-on-surface-variant">
+                    I craft dependable Django applications that balance clean architecture, security, and performance.
+                    My work focuses on APIs, data models, integrations, and the operational details that let products scale.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4">
+                    <a href="#projects" class="hero-btn-primary">See My Work</a>
+                    {% if profile.resume and profile.resume.name %}
+                        <a href="{{ profile.resume.url }}" class="hero-btn-secondary">Download Resume</a>
+                    {% else %}
+                        <span class="hero-btn-secondary opacity-70 cursor-not-allowed" aria-disabled="true">Resume Coming Soon</span>
+                    {% endif %}
+                </div>
+            </div>
+
+            <div class="rounded-3xl border border-white/10 bg-surface-container/80 p-8 shadow-[0_0_40px_rgba(0,229,255,0.08)] reveal">
+                <h3 class="text-xl font-semibold text-white">What I bring</h3>
+                <ul class="mt-6 space-y-4 text-on-surface-variant">
+                    <li class="flex gap-3"><span class="text-primary-fixed-dim">•</span><span>Robust Django architecture for startups and established teams.</span></li>
+                    <li class="flex gap-3"><span class="text-primary-fixed-dim">•</span><span>Clean database design and efficient PostgreSQL workflows.</span></li>
+                    <li class="flex gap-3"><span class="text-primary-fixed-dim">•</span><span>Reliable integrations, API development, and deployment readiness.</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
